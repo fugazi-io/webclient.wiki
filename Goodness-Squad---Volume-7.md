@@ -16,7 +16,7 @@ In both cases there are pages for how to add more commands:
  * [Add a Redis command](https://github.com/fugazi-io/connector.node.redis/wiki/Add-a-Redis-command)
  * [Add a MongoDB command](https://github.com/fugazi-io/connector.node.mongo/wiki/Add-a-MongoDB-command)
 
-Other clients can be started for various other applications such as memcached, memcachedb, couchbase, couchdb, etc.  
+Other clients can be started for various other applications such as memcached, memcachedb, couchbase, couchdb, rabbitmq, etc.  
 This can be done using the `connector.node`, and the redis and mongo projects are good examples of how to do so.
 
 We'd also love to have a connector to the [wordpress rest api](https://developer.wordpress.org/rest-api/), a more detailed description can be found here: [wordpress rest api connector](https://github.com/fugazi-io/webclient/issues/77).
