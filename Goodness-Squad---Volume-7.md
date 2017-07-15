@@ -8,7 +8,7 @@ fugazi.io is a pretty large project and a few pretty small "satellite projects":
  * [connector.node.mongo](https://github.com/fugazi-io/connector.node.mongo): A node package, based on the `connector.node`, for connecting MongoDB to the terminal, creating a mongo cli client
 
 All projects explain how to install and run them.  
-While the main project is big and complicated, the smaller ones are very easy to understand and work with even without any previous experience.  
+While the main project is big and complicated, the smaller ones are very easy to understand and work with without any previous experience.  
 
 The simplest projects to work with are the redis and mongo clients.  
 These projects are far from being complete, and they only implement several of the commands that should be.  
