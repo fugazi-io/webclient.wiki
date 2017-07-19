@@ -24,3 +24,15 @@ We'd also love to have a connector to the [wordpress rest api](https://developer
 We'd also like to have descriptors for existing http APIs.  
 Currently the client doesn't support authentication (except for basic auth), but we're working on supporting oauth2.  
 Until that's ready we can only support APIs which don't require authentication.
+
+-------
+
+## Open issues
+### General
+ - [wordpress rest api connector](https://github.com/fugazi-io/webclient/issues/77)
+
+### redis connector
+ - [SETing objects/arrays doesn't work](https://github.com/fugazi-io/connector.node.redis/issues/14)
+ - ["Internal Server Error" when receiving "ERR no such key" error from Redis client](https://github.com/fugazi-io/connector.node.redis/issues/12)
+ - [more issues for commands implementation](https://github.com/fugazi-io/connector.node.redis/issues)
+
