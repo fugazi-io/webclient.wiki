@@ -31,8 +31,15 @@ Until that's ready we can only support APIs which don't require authentication.
 ### General
  - [wordpress rest api connector](https://github.com/fugazi-io/webclient/issues/77)
 
+### connector
+ - [when proxy is enabled the descriptor has to be a script and not json](https://github.com/fugazi-io/connector.node/issues/2)
+
 ### redis connector
  - [SETing objects/arrays doesn't work](https://github.com/fugazi-io/connector.node.redis/issues/14)
  - ["Internal Server Error" when receiving "ERR no such key" error from Redis client](https://github.com/fugazi-io/connector.node.redis/issues/12)
  - [more issues for commands implementation](https://github.com/fugazi-io/connector.node.redis/issues)
+
+## webclient (not for the faint of heart)
+ - [add namespace as part of syntax](https://github.com/fugazi-io/webclient/issues/74)
+ - you're welcome to browser through the [rest of the issues](https://github.com/fugazi-io/webclient/issues)
 
